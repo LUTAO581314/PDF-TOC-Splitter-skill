@@ -1,0 +1,7 @@
+interface:
+  display_name: "Financial Report PDF RAG"
+  short_description: "Split financial-report PDFs for local-model RAG."
+  default_prompt: "Use $financial-report-pdf-rag to split this financial report into RAG-ready folders and preserve hierarchy, tables, and important notices conservatively."
+
+policy:
+  allow_implicit_invocation: true
